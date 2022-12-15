@@ -5,4 +5,4 @@ test2
 
 [[My page 3#some-chapter]]
 
-edit2
+edit3
